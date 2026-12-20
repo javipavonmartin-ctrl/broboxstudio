@@ -1,0 +1,20 @@
+name: IndexNow (Bing, Yandex, Naver, Seznam...)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Avisar a los buscadores
+        run: |
+          sleep 90
+          KEY=a7055206a09b030c96de9152788cb125
+          URLS=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's/<[^>]*>//g' | python3 -c "import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))")
+          BODY="{\"host\":\"broboxstudio.com\",\"key\":\"$KEY\",\"keyLocation\":\"https://broboxstudio.com/$KEY.txt\",\"urlList\":$URLS}"
+          for E in api.indexnow.org www.bing.com yandex.com searchadvisor.naver.com search.seznam.cz; do
+            echo "$E: $(curl -s -o /dev/null -w '%{http_code}' -X POST https://$E/indexnow -H 'Content-Type: application/json; charset=utf-8' -d "$BODY")"
+          done
+          echo "Google sitemap ping: $(curl -s -o /dev/null -w '%{http_code}' 'https://www.google.com/ping?sitemap=https://broboxstudio.com/sitemap.xml')"
