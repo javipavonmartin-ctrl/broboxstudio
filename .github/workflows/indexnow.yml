@@ -3,11 +3,20 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * 1,4'
+permissions:
+  contents: write
 jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Fecha de actualización del sitemap al día
+        run: |
+          D=$(date -u +%Y-%m-%d)
+          sed -i "s#<lastmod>[^<]*</lastmod>#<lastmod>$D</lastmod>#g" sitemap.xml
+          if ! git diff --quiet; then git config user.name "brobox-bot"; git config user.email "bot@broboxstudio.com"; git commit -qam "Sitemap al día $D"; git push -q; fi
       - name: Avisar a los buscadores
         run: |
           sleep 90
