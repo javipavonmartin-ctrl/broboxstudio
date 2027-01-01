@@ -123,8 +123,42 @@ def apply(res):
     return changed
 
 
+def order():
+    """Portadas: arriba «disponibles» (con algún botón de descarga), ordenados por tiendas y descargas;
+    abajo, en «Muy pronto», los que aún no están en ninguna tienda."""
+    dl_path = os.path.join(ROOT, 'tools', 'downloads.json')
+    dl = json.load(open(dl_path)) if os.path.exists(dl_path) else {}
+    def game(a):
+        m = re.search(r'g/([a-z0-9]+)\.html', a)
+        return m.group(1) if m else ''
+    def key(a):
+        return (-dl.get(game(a), 0), -min(a.count('<a class="bd" href='), 2), game(a))
+    n = 0
+    for f in [os.path.join(ROOT, 'index.html')] + glob.glob(os.path.join(ROOT, '*', 'index.html')):
+        if not os.path.exists(f):
+            continue
+        s = open(f, encoding='utf8').read()
+        tag = '<div class="grid big">'
+        if tag not in s:
+            continue
+        i = s.index(tag)
+        j = s.find('</div></section>', i)
+        seg = s[i:j]
+        h = re.search(r'</div>\s*(<h3 class="lbl">.*?</h3>)<div class="grid">', seg, re.S)
+        if not h:
+            continue
+        arts = re.findall(r'<article class="gc.*?</article>', seg, flags=re.S)
+        norm = lambda a, big: re.sub(r'^<article class="gc(?: big)?"', '<article class="gc big"' if big else '<article class="gc"', a)
+        live = sorted([norm(a, True) for a in arts if '<a class="bd" href=' in a], key=key)
+        soon = sorted([norm(a, False) for a in arts if '<a class="bd" href=' not in a], key=game)
+        new = tag + ''.join(live) + '</div>\n' + h.group(1) + '<div class="grid">' + ''.join(soon)
+        if new != seg:
+            open(f, 'w', encoding='utf8').write(s[:i] + new + s[j:]); n += 1
+    return n
+
+
 if __name__ == '__main__':
     res = json.load(open(STORES)) if '--offline' in sys.argv else check()
     live_i = sum(1 for v in res.values() if v.get('ios'))
     live_p = sum(1 for v in res.values() if v.get('play'))
-    print('App Store: %d · Google Play: %d · páginas cambiadas: %d' % (live_i, live_p, apply(res)))
+    print('App Store: %d · Google Play: %d · páginas cambiadas: %d · portadas ordenadas: %d' % (live_i, live_p, apply(res), order()))
