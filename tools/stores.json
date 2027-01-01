@@ -3,6 +3,9 @@
   "ios": "6846766292",
   "play": "com.agentoops.game"
  },
+ "ajedrez": {
+  "play": "com.brobox.ajedrez"
+ },
  "antes": {},
  "batbop": {
   "play": "com.brobox.batbop"

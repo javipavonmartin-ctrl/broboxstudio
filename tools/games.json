@@ -329,5 +329,8 @@
  "oficinafacil": {
   "bundle": "com.javipavonmartin.oficinafacil",
   "country": "es"
+ },
+ "ajedrez": {
+  "bundle": "com.brobox.ajedrez"
  }
 }
