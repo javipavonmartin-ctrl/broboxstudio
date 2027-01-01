@@ -332,5 +332,17 @@
  },
  "ajedrez": {
   "bundle": "com.brobox.ajedrez"
+ },
+ "tongits": {
+  "bundle": "com.brobox.tongits"
+ },
+ "ordena": {
+  "bundle": "com.brobox.ordena"
+ },
+ "dardos": {
+  "bundle": "com.brobox.dardos"
+ },
+ "jinglehoof": {
+  "bundle": "com.brobox.jinglehoof"
  }
 }
