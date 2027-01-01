@@ -37,7 +37,7 @@ def check():
     res = {}
     for g, v in GAMES.items():
         r = {}
-        st, body = get('https://itunes.apple.com/lookup?bundleId=%s&country=us' % v['bundle'])
+        st, body = get('https://itunes.apple.com/lookup?bundleId=%s&country=%s' % (v['bundle'], v.get('country', 'us')))
         if st == 200:
             try:
                 items = json.loads(body).get('results', [])
@@ -114,7 +114,8 @@ def apply(res):
         else:                                            # portadas: una tarjeta por juego
             def art(a):
                 g = re.search(r'g/([a-z0-9]+)\.html', a.group(0))
-                return badges(a.group(0), res[g.group(1)], lab) if g and g.group(1) in res else a.group(0)
+                k = g.group(1) if g else ('oficinafacil' if 'oficinafacilapp.es' in a.group(0) else None)
+                return badges(a.group(0), res[k], lab) if k in res else a.group(0)
             n = re.sub(r'<article class="gc.*?</article>', art, s, flags=re.S)
         if n != s:
             open(f, 'w', encoding='utf8').write(n)

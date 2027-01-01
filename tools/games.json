@@ -325,5 +325,9 @@
  },
  "zoo": {
   "bundle": "com.brobox.zoo"
+ },
+ "oficinafacil": {
+  "bundle": "com.javipavonmartin.oficinafacil",
+  "country": "es"
  }
 }
