@@ -1,0 +1,19 @@
+name: Botones de tiendas al día (App Store y Google Play)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+permissions:
+  contents: write
+jobs:
+  stores:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/stores.py
+      - run: |
+          if ! git diff --quiet; then
+            git config user.name "brobox-bot"; git config user.email "bot@broboxstudio.com"
+            git add -A; git commit -qm "Botones de App Store y Google Play al día"
+            for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          fi

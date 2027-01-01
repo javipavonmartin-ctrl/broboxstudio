@@ -1,0 +1,329 @@
+{
+ "agentoops": {
+  "bundle": "com.agentoops.game"
+ },
+ "antes": {
+  "bundle": "com.brobox.antes"
+ },
+ "batbop": {
+  "bundle": "com.brobox.batbop"
+ },
+ "bingo": {
+  "bundle": "com.brobox.bingo"
+ },
+ "blockdropparty": {
+  "bundle": "com.blockdropparty.game"
+ },
+ "blokazo": {
+  "bundle": "com.blokazo.game"
+ },
+ "bloomworld": {
+  "bundle": "com.brobox.bloomworld"
+ },
+ "board": {
+  "bundle": "com.brobox.boardgames"
+ },
+ "boltzoo": {
+  "bundle": "com.brobox.boltzoo"
+ },
+ "bonkabloon": {
+  "bundle": "com.brobox.bonkabloon"
+ },
+ "boomtoys": {
+  "bundle": "com.brobox.boomtoys"
+ },
+ "bricksmash": {
+  "bundle": "com.brobox.bricksmash"
+ },
+ "brisaddle": {
+  "bundle": "com.brobox.brisaddle"
+ },
+ "brobrothers": {
+  "bundle": "com.brobox.brothers"
+ },
+ "bubblebuddies": {
+  "bundle": "com.bubblebuddies.merge"
+ },
+ "bugsygarden": {
+  "bundle": "com.brobox.bugsygarden"
+ },
+ "busescape": {
+  "bundle": "com.brobox.busescape"
+ },
+ "canastu": {
+  "bundle": "com.brobox.canastu"
+ },
+ "cards": {
+  "bundle": "com.brobox.cardclub"
+ },
+ "carescape": {
+  "bundle": "com.brobox.carescape"
+ },
+ "cartasesp": {
+  "bundle": "com.brobox.cartasesp"
+ },
+ "chroma": {
+  "bundle": "com.brobox.chroma"
+ },
+ "cocosmash": {
+  "bundle": "com.brobox.cocosmash"
+ },
+ "dancepaws": {
+  "bundle": "com.brobox.dancepaws"
+ },
+ "digtrucks": {
+  "bundle": "com.brobox.digtrucks"
+ },
+ "dinohatch": {
+  "bundle": "com.brobox.dinohatch"
+ },
+ "dominopro": {
+  "bundle": "com.brobox.dominopro"
+ },
+ "dooden": {
+  "bundle": "com.brobox.dooden"
+ },
+ "driftleaf": {
+  "bundle": "com.brobox.driftleaf"
+ },
+ "fixfancy": {
+  "bundle": "com.brobox.fixfancy"
+ },
+ "flingpals": {
+  "bundle": "com.brobox.flingpals"
+ },
+ "fluffmallow": {
+  "bundle": "com.brobox.fluffmallow"
+ },
+ "flypals": {
+  "bundle": "com.brobox.flypals"
+ },
+ "footballanimals": {
+  "bundle": "com.brobox.footballanimals"
+ },
+ "glampaws": {
+  "bundle": "com.brobox.glampaws"
+ },
+ "globo": {
+  "bundle": "com.brobox.globo"
+ },
+ "golazu": {
+  "bundle": "com.brobox.golazu"
+ },
+ "hexastack": {
+  "bundle": "com.brobox.hexastack"
+ },
+ "highwayrush": {
+  "bundle": "com.brobox.highwayrush"
+ },
+ "holeeater": {
+  "bundle": "com.brobox.holeeater"
+ },
+ "hora": {
+  "bundle": "com.brobox.hora"
+ },
+ "inkroam": {
+  "bundle": "com.brobox.inkroam"
+ },
+ "islandshift": {
+  "bundle": "com.brobox.islandshift"
+ },
+ "jellytwins": {
+  "bundle": "com.brobox.jellytwins"
+ },
+ "jetpaws": {
+  "bundle": "com.brobox.jetpaws"
+ },
+ "kazojump": {
+  "bundle": "com.kazojump.game"
+ },
+ "kazominedash": {
+  "bundle": "com.kazominedash.game"
+ },
+ "kazorailrun": {
+  "bundle": "com.kazorailrun.game"
+ },
+ "logic": {
+  "bundle": "com.brobox.logic"
+ },
+ "lumi": {
+  "bundle": "com.brobox.lumi"
+ },
+ "lunapipix": {
+  "bundle": "com.brobox.lunapipix"
+ },
+ "mates": {
+  "bundle": "com.brobox.mates"
+ },
+ "memorazo": {
+  "bundle": "com.brobox.memorazo"
+ },
+ "mochi": {
+  "bundle": "com.brobox.mochi"
+ },
+ "moflimix": {
+  "bundle": "com.brobox.moflimix"
+ },
+ "molemaroo": {
+  "bundle": "com.brobox.molemaroo"
+ },
+ "moorlumi": {
+  "bundle": "com.brobox.moorlumi"
+ },
+ "mudjam": {
+  "bundle": "com.brobox.mudjam"
+ },
+ "munchmolar": {
+  "bundle": "com.brobox.munchmolar"
+ },
+ "neonknots": {
+  "bundle": "com.neonknots.game"
+ },
+ "nutto": {
+  "bundle": "com.brobox.nutto"
+ },
+ "paintgrab": {
+  "bundle": "com.brobox.paintgrab"
+ },
+ "palabras": {
+  "bundle": "com.brobox.palabras"
+ },
+ "parchispro": {
+  "bundle": "com.brobox.parchispro"
+ },
+ "pawprint": {
+  "bundle": "com.brobox.pawprint"
+ },
+ "pawslope": {
+  "bundle": "com.brobox.pawslope"
+ },
+ "pawtide": {
+  "bundle": "com.brobox.pawtide"
+ },
+ "pawtiva": {
+  "bundle": "com.brobox.pawtiva"
+ },
+ "pax": {
+  "bundle": "com.brobox.pax"
+ },
+ "peekaburrow": {
+  "bundle": "com.brobox.peekaburrow"
+ },
+ "peques": {
+  "bundle": "com.brobox.peques"
+ },
+ "pinrescue": {
+  "bundle": "com.brobox.pinrescue"
+ },
+ "pintapornumeros": {
+  "bundle": "com.brobox.pintapornumeros"
+ },
+ "planetpals": {
+  "bundle": "com.brobox.planetpals"
+ },
+ "plumokingdom": {
+  "bundle": "com.plumokingdom.game"
+ },
+ "pocketpals": {
+  "bundle": "com.brobox.pocketpals"
+ },
+ "pophero": {
+  "bundle": "com.brobox.pophero"
+ },
+ "postamori": {
+  "bundle": "com.brobox.postamori"
+ },
+ "puckaroo": {
+  "bundle": "com.brobox.puckaroo"
+ },
+ "puttalu": {
+  "bundle": "com.brobox.puttalu"
+ },
+ "quiz": {
+  "bundle": "com.brobox.quiz"
+ },
+ "racketpals": {
+  "bundle": "com.brobox.racketpals"
+ },
+ "robot": {
+  "bundle": "com.brobox.robot"
+ },
+ "rolly": {
+  "bundle": "com.brobox.rolly"
+ },
+ "screwjam": {
+  "bundle": "com.brobox.screwjam"
+ },
+ "scribblumi": {
+  "bundle": "com.brobox.scribblumi"
+ },
+ "skippuff": {
+  "bundle": "com.brobox.skippuff"
+ },
+ "skyblockrun": {
+  "bundle": "com.skyblockrun.game"
+ },
+ "snakerush": {
+  "bundle": "com.brobox.snakerush"
+ },
+ "snapsafari": {
+  "bundle": "com.brobox.snapsafari"
+ },
+ "solar": {
+  "bundle": "com.brobox.solar"
+ },
+ "solitaire": {
+  "bundle": "com.brobox.solitaire"
+ },
+ "sopadeletras": {
+  "bundle": "com.brobox.sopadeletras"
+ },
+ "splashbrawl": {
+  "bundle": "com.brobox.splashbrawl"
+ },
+ "sproutsizzle": {
+  "bundle": "com.brobox.sproutsizzle"
+ },
+ "sudoku": {
+  "bundle": "com.brobox.sudokumaster"
+ },
+ "sunnyshack": {
+  "bundle": "com.brobox.sunnyshack"
+ },
+ "sunspike": {
+  "bundle": "com.brobox.sunspike"
+ },
+ "sweetpop": {
+  "bundle": "com.brobox.sweetpop"
+ },
+ "tilemoon": {
+  "bundle": "com.tilemoon.game"
+ },
+ "tilewisp": {
+  "bundle": "com.brobox.tilewisp"
+ },
+ "tiny": {
+  "bundle": "com.brobox.tinytown"
+ },
+ "tinyfire": {
+  "bundle": "com.brobox.tinyfire"
+ },
+ "tinylife": {
+  "bundle": "com.brobox.tinylife"
+ },
+ "vexo": {
+  "bundle": "com.brobox.vexo"
+ },
+ "wispalumi": {
+  "bundle": "com.brobox.wispalumi"
+ },
+ "yarnsort": {
+  "bundle": "com.brobox.yarnsort"
+ },
+ "yumzoo": {
+  "bundle": "com.brobox.yumzoo"
+ },
+ "zoo": {
+  "bundle": "com.brobox.zoo"
+ }
+}
